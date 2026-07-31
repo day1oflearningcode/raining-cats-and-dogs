@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    background: skyblue;
+    position: relative;
+    overflow: hidden;
+}
+
+.cloud-wrapper {
+    position: absolute;
+    width: 220px;
+    height: 140px;
+    cursor: pointer;
+}
+
+.cloud-image {
+    display: block;
+    width: 300px;
+    height: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.animal {
+    position: absolute;
+    width: 72px;
+    height: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    opacity: 1;
+}
+
+.animal-cat {
+    width: 78px;
+    top: 48%;
+}
+
+.cloud-wrapper:hover .animal {
+    transform: translate(-50%, 500px);
+    opacity: 0;
+    transition: transform 3s linear, opacity 0.3s ease 2.7s;
+}
+
+.cloud-1 {
+    top: 10%;
+    left: 8%;
+}
+
+.cloud-2 {
+    top: 33%;
+    left: 35%;
+}
+
+.cloud-3 {
+    top: 8%;
+    left: 58%;
+}
